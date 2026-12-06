@@ -1,0 +1,1991 @@
+<!DOCTYPE html>
+<html lang="da" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emma Enemark (@emma.enemark) — Kommunikation, SoMe &amp; Branding</title>
+  <meta name="description" content="Emma Enemark Thomsen — Cand.merc. i Brand Management & Marketing Communication. Kommunikation, der kan mærkes i krydsfeltet mellem strategi, SoMe og mennesker." />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://emmaenemark.dk/" />
+  <meta property="og:title" content="Emma Enemark (@emma.enemark) — Kommunikation, SoMe & Branding" />
+  <meta property="og:description" content="Kommunikatør der favner bredt – fra strategi og brand til content man kan mærke. Udforsk mit interaktive SoMe-CV eller skift til hurtigt HR-CV." />
+  <meta property="og:image" content="https://media.licdn.com/dms/image/v2/D4D03AQESLaTkn1KHVw/profile-displayphoto-shrink_800_800/B4DZaNTMzJGcAc-/0/1746127343951?e=1798070400&v=beta&t=17ab7r6hh4aKJEdbf4hehEBd-xx1aLL_ggPXIWd_gy8" />
+  <meta property="og:locale" content="da_DK" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Fonts: Plus Jakarta Sans (UI/Body) & Fraunces (Editorial Serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            surface: '#FAFAFA',
+            paper: '#FAF8F5',
+            sand: '#F2EFE9',
+            ink: '#1A1A1A',
+            muted: '#666666',
+            forest: '#2D4F3C',
+            'forest-dark': '#213B2C',
+            sage: '#E6EFE9',
+            terracotta: '#C46B48',
+            'terracotta-soft': '#F6EAE4',
+            hairline: '#E5E5E5',
+          },
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'system-ui', '-apple-system', 'sans-serif'],
+            serif: ['Fraunces', 'Georgia', 'serif'],
+          },
+          boxShadow: {
+            card: '0 10px 30px -15px rgba(26, 26, 26, 0.12)',
+            modal: '0 25px 60px -15px rgba(0, 0, 0, 0.35)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #FAFAFA;
+      color: #1A1A1A;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Instagram gradient story ring */
+    .ig-ring {
+      background: linear-gradient(45deg, #F09433 0%, #E6683C 25%, #DC2743 50%, #CC2366 75%, #2D4F3C 100%);
+    }
+    .ig-ring-viewed {
+      background: #D4D4D4;
+    }
+
+    /* Hide scrollbar for horizontal highlights */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Heart burst animation on double click */
+    @keyframes heartPop {
+      0% { transform: scale(0); opacity: 0; }
+      25% { transform: scale(1.25); opacity: 1; }
+      60% { transform: scale(1); opacity: 1; }
+      100% { transform: scale(1.35); opacity: 0; }
+    }
+    .animate-heart-pop {
+      animation: heartPop 0.75s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    /* Floating reaction emoji animation in Story viewer */
+    @keyframes floatEmoji {
+      0% { transform: translateY(0) scale(0.7); opacity: 0; }
+      15% { opacity: 1; transform: translateY(-20px) scale(1.15); }
+      100% { transform: translateY(-240px) scale(1.3) rotate(12deg); opacity: 0; }
+    }
+    .floating-emoji {
+      animation: floatEmoji 1.35s ease-out forwards;
+      pointer-events: none;
+    }
+
+    /* Subtle pulse for status dot */
+    @keyframes gentlePulse {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.25); opacity: 0.7; }
+    }
+    .online-dot {
+      animation: gentlePulse 2.2s infinite;
+    }
+
+    /* Print / PDF Styles: ALWAYS print ONLY the clean HR-CV */
+    @media print {
+      @page {
+        margin: 12mm 14mm;
+        size: A4;
+      }
+      body {
+        background: #FFFFFF !important;
+        color: #1A1A1A !important;
+      }
+      #top-bar,
+      #some-view,
+      #story-modal,
+      #post-modal,
+      #dm-modal,
+      #toast,
+      .no-print {
+        display: none !important;
+      }
+      #hr-view {
+        display: block !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        max-width: 100% !important;
+      }
+      #hr-card {
+        box-shadow: none !important;
+        border: none !important;
+        padding: 0 !important;
+        background: #FFFFFF !important;
+      }
+      .print-break-avoid {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body class="bg-surface text-ink min-h-screen flex flex-col selection:bg-sage selection:text-forest">
+
+  <!-- =====================================================================
+       1. STICKY TOP BAR (ALWAYS VISIBLE — HR ESCAPE HATCH)
+  ====================================================================== -->
+  <header id="top-bar" class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-hairline no-print">
+    <div class="max-w-[975px] mx-auto px-3 sm:px-6 h-16 flex items-center justify-between gap-2">
+
+      <!-- Left: Editorial Wordmark -->
+      <button type="button" onclick="setView('some'); window.scrollTo({top: 0, behavior: 'smooth'});" class="flex items-center gap-2 text-left group focus:outline-none">
+        <span class="w-8 h-8 rounded-xl bg-forest text-white flex items-center justify-center shadow-sm group-hover:bg-forest-dark transition-colors">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <rect x="3" y="3" width="18" height="18" rx="5" />
+            <circle cx="12" cy="12" r="4" />
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+          </svg>
+        </span>
+        <span class="font-serif text-lg sm:text-xl font-medium tracking-tight text-ink hidden sm:inline">emma.enemark</span>
+      </button>
+
+      <!-- Center: Prominent Pill Segmented Toggle (SoMe-visning <-> Hurtigt HR-CV) -->
+      <div class="flex items-center bg-neutral-100 p-1 rounded-full border border-hairline/90 shadow-inner" role="tablist" aria-label="Skift visning">
+        <button
+          id="btn-view-some"
+          type="button"
+          role="tab"
+          aria-selected="true"
+          onclick="setView('some')"
+          class="flex items-center gap-1.5 px-3 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-white text-ink shadow-sm transition-all"
+        >
+          <svg class="w-3.5 h-3.5 text-forest" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <rect x="3" y="3" width="7" height="7" rx="1" />
+            <rect x="14" y="3" width="7" height="7" rx="1" />
+            <rect x="3" y="14" width="7" height="7" rx="1" />
+            <rect x="14" y="14" width="7" height="7" rx="1" />
+          </svg>
+          <span>SoMe-visning</span>
+        </button>
+        <button
+          id="btn-view-hr"
+          type="button"
+          role="tab"
+          aria-selected="false"
+          onclick="setView('hr')"
+          title="Til travle rekrutterere"
+          class="flex items-center gap-1.5 px-3 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold text-muted hover:text-ink transition-all"
+        >
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+          </svg>
+          <span>Hurtigt HR-CV</span>
+        </button>
+      </div>
+
+      <!-- Right: Gem PDF + DM / Kontakt -->
+      <div class="flex items-center gap-1.5 sm:gap-2">
+        <button
+          type="button"
+          onclick="window.print()"
+          title="Print eller gem HR-CV som PDF"
+          class="hidden md:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full text-xs font-semibold text-ink bg-neutral-100 hover:bg-neutral-200/80 transition-colors"
+        >
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 16v-8m0 8l-3-3m3 3l3-3M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" />
+          </svg>
+          Gem PDF
+        </button>
+
+        <button
+          type="button"
+          onclick="openDmModal()"
+          aria-label="Send DM eller kontakt Emma"
+          class="relative inline-flex items-center gap-1.5 px-3 sm:px-3.5 py-2 rounded-full text-xs font-semibold bg-forest text-white hover:bg-forest-dark transition-colors shadow-sm"
+        >
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
+          </svg>
+          <span class="hidden sm:inline">DM</span>
+          <span class="w-2 h-2 rounded-full bg-emerald-300 online-dot"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       VIEW 1: SOME-VISNING (INSTAGRAM PROFILE EXPERIENCE)
+  ====================================================================== -->
+  <main id="some-view" class="flex-1 max-w-[935px] w-full mx-auto px-3 sm:px-6 pt-6 sm:pt-10 pb-20">
+
+    <!-- 2. INSTAGRAM PROFILE HEADER -->
+    <section class="flex flex-col md:flex-row items-center md:items-start gap-6 md:gap-14 pb-8 sm:pb-10">
+
+      <!-- Left: Avatar with Animated Story Ring & Floating Status Note -->
+      <div class="relative flex-shrink-0 pt-5 md:pt-4">
+        <!-- Instagram Note / Status Bubble -->
+        <button
+          type="button"
+          onclick="openStory(0)"
+          class="absolute -top-1 left-1/2 -translate-x-1/2 z-10 whitespace-nowrap bg-white border border-hairline shadow-md rounded-2xl px-3 py-1 text-[11px] font-medium text-ink hover:scale-105 transition-transform"
+        >
+          Klar til nye eventyr 👋
+        </button>
+
+        <!-- Clickable Avatar Ring -->
+        <button
+          id="profile-avatar-ring"
+          type="button"
+          onclick="openStory(0)"
+          aria-label="Se Emma's Om mig Story"
+          class="ig-ring p-[3.5px] rounded-full block hover:scale-[1.02] transition-transform focus:outline-none focus:ring-2 focus:ring-forest"
+        >
+          <div class="bg-white p-[3px] rounded-full">
+            <div class="w-28 h-28 sm:w-36 sm:h-36 md:w-40 md:h-40 rounded-full overflow-hidden bg-sage relative">
+              <img
+                src="https://media.licdn.com/dms/image/v2/D4D03AQESLaTkn1KHVw/profile-displayphoto-shrink_800_800/B4DZaNTMzJGcAc-/0/1746127343951?e=1798070400&v=beta&t=17ab7r6hh4aKJEdbf4hehEBd-xx1aLL_ggPXIWd_gy8"
+                alt="Emma Enemark Thomsen"
+                class="w-full h-full object-cover"
+                onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden w-full h-full flex items-center justify-center bg-sage text-forest font-serif text-4xl font-medium">
+                EE
+              </div>
+            </div>
+          </div>
+        </button>
+      </div>
+
+      <!-- Right: Handle, Actions, Stats & Bio -->
+      <div class="flex-1 w-full text-center md:text-left">
+        <!-- Username & Action Buttons -->
+        <div class="flex flex-col sm:flex-row items-center md:items-center gap-3 sm:gap-4 mb-5">
+          <div class="flex items-center gap-1.5">
+            <h1 class="text-xl sm:text-2xl font-semibold tracking-tight text-ink">emma.enemark</h1>
+            <!-- Verified Badge -->
+            <svg class="w-5 h-5 text-forest" viewBox="0 0 24 24" fill="currentColor" aria-label="Verificeret profil">
+              <path d="M12 2l2.39 2.09 3.16-.25 1.19 2.94 2.74 1.6-.62 3.11 1.64 2.71-2.09 2.39.25 3.16-2.94 1.19-1.6 2.74-3.11-.62-2.71 1.64-2.39-2.09-3.16.25-1.19-2.94-2.74-1.6.62-3.11L1.5 11.4l2.09-2.39-.25-3.16 2.94-1.19 1.6-2.74 3.11.62L12 2zm-1.2 13.6l5.4-5.4-1.4-1.4-4 4-1.8-1.8-1.4 1.4 3.2 3.2z"/>
+            </svg>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-center gap-2">
+            <button
+              type="button"
+              onclick="openDmModal()"
+              class="px-5 py-1.5 rounded-lg bg-forest text-white text-sm font-semibold hover:bg-forest-dark transition-colors shadow-sm"
+            >
+              Send DM
+            </button>
+            <button
+              type="button"
+              onclick="setView('hr')"
+              class="px-4 py-1.5 rounded-lg bg-neutral-200/75 text-ink text-sm font-semibold hover:bg-neutral-200 transition-colors"
+            >
+              Hent CV
+            </button>
+            <a
+              href="https://www.linkedin.com/in/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-1 px-3.5 py-1.5 rounded-lg bg-neutral-200/75 text-ink text-sm font-semibold hover:bg-neutral-200 transition-colors"
+            >
+              LinkedIn
+              <svg class="w-3.5 h-3.5 opacity-70" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Stats Row -->
+        <div class="flex items-center justify-center md:justify-start gap-7 sm:gap-10 mb-5 text-sm sm:text-base border-y md:border-y-0 border-hairline py-3 md:py-0">
+          <div><strong class="font-semibold text-ink">9</strong> <span class="text-muted">opslag</span></div>
+          <div><strong class="font-semibold text-ink">5+ år</strong> <span class="text-muted">erfaring</span></div>
+          <div><strong class="font-semibold text-ink">Cand.merc</strong> <span class="text-muted">SDU</span></div>
+        </div>
+
+        <!-- Bio Section -->
+        <div class="space-y-1 text-sm leading-relaxed max-w-xl mx-auto md:mx-0">
+          <p class="font-semibold text-ink">
+            Emma Enemark Thomsen <span class="font-normal text-muted ml-1">hun/hende</span>
+          </p>
+          <p class="text-forest font-medium text-xs sm:text-sm">
+            Kommunikation · SoMe · Marketing · Web
+          </p>
+          <p class="text-ink pt-1">
+            Kommunikatør der favner bredt – fra strategi og brand til content man kan mærke 💚
+          </p>
+          <p class="text-ink">
+            Med et strejf af antropologi forstår jeg mennesker, kultur og forbrugeradfærd.
+          </p>
+          <p class="text-ink">
+            Indimellem børn og barsler. You're welcome, samfundet. 📍 Odense
+          </p>
+          <div class="pt-1.5 flex flex-wrap items-center justify-center md:justify-start gap-x-2 gap-y-1 font-semibold text-forest">
+            <span>🔗 emmaenemark.dk</span>
+            <span class="text-muted font-normal">·</span>
+            <button
+              type="button"
+              onclick="copyText('hej@emmaenemark.dk', 'E-mail kopieret: hej@emmaenemark.dk')"
+              class="hover:underline focus:outline-none"
+              title="Klik for at kopiere e-mail"
+            >
+              hej@emmaenemark.dk
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. INTERACTIVE TAPPABLE STORY HIGHLIGHTS -->
+    <section aria-label="Story Highlights" class="pb-8 sm:pb-10">
+      <div id="highlights-row" class="flex items-start gap-4 sm:gap-7 overflow-x-auto no-scrollbar py-2 px-1">
+        <!-- Rendered dynamically by JS so viewed state stays in sync -->
+      </div>
+    </section>
+
+    <!-- 4. PROFILE TABS & 3-COLUMN CURATED INSTAGRAM FEED GRID -->
+    <section aria-label="Opslag og cases">
+      <!-- Tabs Bar -->
+      <div class="border-t border-hairline flex items-center justify-center gap-8 sm:gap-14 mb-4 sm:mb-7" role="tablist">
+        <button
+          type="button"
+          role="tab"
+          data-feed-tab="posts"
+          aria-selected="true"
+          class="feed-tab -mt-[1px] border-t border-ink py-3.5 flex items-center gap-1.5 text-xs font-semibold tracking-widest uppercase text-ink transition-colors"
+        >
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <rect x="3" y="3" width="7" height="7" />
+            <rect x="14" y="3" width="7" height="7" />
+            <rect x="3" y="14" width="7" height="7" />
+            <rect x="14" y="14" width="7" height="7" />
+          </svg>
+          Opslag
+        </button>
+
+        <button
+          type="button"
+          role="tab"
+          data-feed-tab="cases"
+          aria-selected="false"
+          class="feed-tab -mt-[1px] border-t border-transparent py-3.5 flex items-center gap-1.5 text-xs font-semibold tracking-widest uppercase text-muted hover:text-ink transition-colors"
+        >
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z" />
+          </svg>
+          Cases
+        </button>
+
+        <button
+          type="button"
+          role="tab"
+          data-feed-tab="tagged"
+          aria-selected="false"
+          class="feed-tab -mt-[1px] border-t border-transparent py-3.5 flex items-center gap-1.5 text-xs font-semibold tracking-widest uppercase text-muted hover:text-ink transition-colors"
+        >
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+          </svg>
+          Tagget i
+        </button>
+      </div>
+
+      <!-- Feed Grid (Opslag & Cases) -->
+      <div id="feed-grid" class="grid grid-cols-3 gap-1 sm:gap-5">
+        <!-- Populated by JS -->
+      </div>
+
+      <!-- Tagged Grid ("Hvad kolleger & chefer tagger mig i") -->
+      <div id="tagged-view" class="hidden">
+        <div class="text-center max-w-lg mx-auto mb-6">
+          <p class="text-xs uppercase tracking-[0.18em] font-semibold text-forest mb-1">Kompetencer i praksis</p>
+          <h2 class="font-serif text-2xl font-medium text-ink">Hvad kolleger &amp; chefer tagger mig i</h2>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
+          <!-- Skill Card 1 -->
+          <div class="bg-white rounded-2xl p-6 border border-hairline shadow-sm">
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-sage text-forest">@strategi_og_brand</span>
+              <span class="text-xs text-muted">Cand.merc · SDU</span>
+            </div>
+            <h3 class="font-serif text-xl font-medium text-ink mb-2">Strategi &amp; Brand</h3>
+            <p class="text-sm text-muted leading-relaxed mb-4">
+              Oversætter komplekse dagsordener og brandstrategier til tydelig intern og ekstern kommunikation, der skaber retning og fællesskab.
+            </p>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="text-xs px-2.5 py-1 rounded-full bg-sand text-ink">Brand Management</span>
+              <span class="text-xs px-2.5 py-1 rounded-full bg-sand text-ink">Kampagner</span>
+              <span class="text-xs px-2.5 py-1 rounded-full bg-sand text-ink">Positionering</span>
+            </div>
+          </div>
+
+          <!-- Skill Card 2 -->
+          <div class="bg-white rounded-2xl p-6 border border-hairline shadow-sm">
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-terracotta-soft text-terracotta">@some_redaktionen</span>
+              <span class="text-xs text-muted">Odense Kommune</span>
+            </div>
+            <h3 class="font-serif text-xl font-medium text-ink mb-2">SoMe &amp; Redaktørledelse</h3>
+            <p class="text-sm text-muted leading-relaxed mb-4">
+              Overordnet ansvar for hovedkanaler – indholdsmæssigt, teknisk og strategisk – samt redaktionel ledelse og sparring for øvrige redaktører.
+            </p>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="text-xs px-2.5 py-1 rounded-full bg-sand text-ink">SoMe-strategi</span>
+              <span class="text-xs px-2.5 py-1 rounded-full bg-sand text-ink">Redaktionel ledelse</span>
+              <span class="text-xs px-2.5 py-1 rounded-full bg-sand text-ink">Storytelling</span>
+            </div>
+          </div>
+
+          <!-- Skill Card 3 -->
+          <div class="bg-white rounded-2xl p-6 border border-hairline shadow-sm">
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-sage text-forest">@antropolog_noter</span>
+              <span class="text-xs text-muted">GetWhy · SDU</span>
+            </div>
+            <h3 class="font-serif text-xl font-medium text-ink mb-2">Antropologi &amp; Indsigt</h3>
+            <p class="text-sm text-muted leading-relaxed mb-4">
+              Kvalitativ interviewanalyse, UX-metoder og markedsetnografi omsat til menneskelig forbrugerforståelse og konkret forretningsværdi.
+            </p>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="text-xs px-2.5 py-1 rounded-full bg-sand text-ink">Kvalitativ analyse</span>
+              <span class="text-xs px-2.5 py-1 rounded-full bg-sand text-ink">UX-indsigt</span>
+              <span class="text-xs px-2.5 py-1 rounded-full bg-sand text-ink">Forbrugeradfærd</span>
+            </div>
+          </div>
+
+          <!-- Skill Card 4 -->
+          <div class="bg-white rounded-2xl p-6 border border-hairline shadow-sm">
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-neutral-100 text-ink">@web_og_seo</span>
+              <span class="text-xs text-muted">Digital formidling</span>
+            </div>
+            <h3 class="font-serif text-xl font-medium text-ink mb-2">Web, CMS &amp; SEO</h3>
+            <p class="text-sm text-muted leading-relaxed mb-4">
+              Stærk digital værktøjskasse med erfaring i Sitecore CMS, on-page og teknisk SEO, webanalyse, e-læring og moderne AI-workflows.
+            </p>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="text-xs px-2.5 py-1 rounded-full bg-sand text-ink">Sitecore CMS</span>
+              <span class="text-xs px-2.5 py-1 rounded-full bg-sand text-ink">SEO &amp; Webanalyse</span>
+              <span class="text-xs px-2.5 py-1 rounded-full bg-sand text-ink">E-læring &amp; AI</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Subtle Footer inside SoMe view -->
+    <footer class="mt-16 pt-8 border-t border-hairline text-center text-xs text-muted space-y-2">
+      <p>
+        Lavet til nysgerrige rekrutterere &amp; kolleger ·
+        <button type="button" onclick="setView('hr')" class="text-forest font-semibold hover:underline">Skift til Hurtigt HR-CV</button>
+      </p>
+      <p>© <span class="js-year"></span> Emma Enemark Thomsen · Odense, Danmark</p>
+    </footer>
+  </main>
+
+  <!-- =====================================================================
+       VIEW 2: HURTIGT HR-CV (EXECUTIVE SCANDINAVIAN EDITORIAL CV)
+  ====================================================================== -->
+  <section id="hr-view" class="hidden flex-1 max-w-4xl w-full mx-auto px-4 sm:px-6 py-8 sm:py-12">
+    <div id="hr-card" class="bg-paper rounded-3xl border border-hairline shadow-card p-6 sm:p-12 space-y-10">
+
+      <!-- HR Header -->
+      <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 pb-8 border-b border-hairline">
+        <div class="flex items-center gap-5">
+          <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl overflow-hidden bg-sage flex-shrink-0 border border-hairline">
+            <img
+              src="https://media.licdn.com/dms/image/v2/D4D03AQESLaTkn1KHVw/profile-displayphoto-shrink_800_800/B4DZaNTMzJGcAc-/0/1746127343951?e=1798070400&v=beta&t=17ab7r6hh4aKJEdbf4hehEBd-xx1aLL_ggPXIWd_gy8"
+              alt="Emma Enemark Thomsen"
+              class="w-full h-full object-cover"
+              onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+            />
+            <div class="hidden w-full h-full flex items-center justify-center bg-sage text-forest font-serif text-2xl font-medium">EE</div>
+          </div>
+          <div>
+            <h1 class="font-serif text-3xl sm:text-4xl font-medium tracking-tight text-ink">Emma Enemark Thomsen</h1>
+            <p class="text-forest font-semibold text-sm sm:text-base mt-1">Kommunikation | SoMe | Marketing | Web</p>
+            <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs sm:text-sm text-muted mt-2">
+              <span>Odense, Syddanmark</span>
+              <span>·</span>
+              <a href="mailto:hej@emmaenemark.dk" class="hover:text-forest underline decoration-forest/30">hej@emmaenemark.dk</a>
+              <span>·</span>
+              <span>emmaenemark.dk</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2 no-print w-full sm:w-auto">
+          <button
+            type="button"
+            onclick="window.print()"
+            class="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-forest text-white text-sm font-semibold hover:bg-forest-dark transition-colors shadow-sm"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+            </svg>
+            Print / Gem som PDF
+          </button>
+        </div>
+      </div>
+
+      <!-- Profil -->
+      <div class="print-break-avoid">
+        <h2 class="text-xs uppercase tracking-[0.2em] font-semibold text-forest mb-3">Profil</h2>
+        <p class="text-sm sm:text-base text-ink leading-relaxed">
+          Alsidig kommunikations- og brandingprofil (Cand.merc. i Brand Management &amp; Marketing Communication) med 5+ års erfaring inden for strategisk kommunikation, sociale medier, web og kvalitativ forbrugerindsigt. Min styrke ligger i krydsfeltet mellem faglighederne: Jeg kan både tænke strategisk, lede redaktionelt, lege med formaterne og bruge et antropologisk blik til at skabe kommunikation, der kan mærkes og bygger fællesskaber.
+        </p>
+      </div>
+
+      <!-- Kernekompetencer (3-column grid) -->
+      <div class="print-break-avoid">
+        <h2 class="text-xs uppercase tracking-[0.2em] font-semibold text-forest mb-4">Kernekompetencer</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="bg-white rounded-2xl p-5 border border-hairline">
+            <h3 class="font-serif text-lg font-medium text-ink mb-1.5">Strategi &amp; Brand</h3>
+            <p class="text-xs sm:text-sm text-muted leading-relaxed">
+              Brand Management, intern &amp; ekstern kommunikation, kampagneudvikling, storytelling og positionering.
+            </p>
+          </div>
+          <div class="bg-white rounded-2xl p-5 border border-hairline">
+            <h3 class="font-serif text-lg font-medium text-ink mb-1.5">SoMe &amp; Redaktørledelse</h3>
+            <p class="text-xs sm:text-sm text-muted leading-relaxed">
+              Strategisk, indholdsmæssigt og teknisk ansvar for hovedkanaler samt redaktionel ledelse af øvrige redaktører.
+            </p>
+          </div>
+          <div class="bg-white rounded-2xl p-5 border border-hairline">
+            <h3 class="font-serif text-lg font-medium text-ink mb-1.5">Antropologi, Web &amp; Indsigt</h3>
+            <p class="text-xs sm:text-sm text-muted leading-relaxed">
+              Kvalitativ &amp; UX-analyse, forbrugeradfærd, Sitecore CMS, on-page/teknisk SEO, webanalyse og e-læring.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Erhvervserfaring -->
+      <div>
+        <h2 class="text-xs uppercase tracking-[0.2em] font-semibold text-forest mb-5">Erhvervserfaring</h2>
+        <div class="space-y-6">
+
+          <!-- Barsel -->
+          <article class="print-break-avoid pb-5 border-b border-hairline/80">
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+              <h3 class="font-semibold text-ink text-base">Barsel <span class="font-normal text-muted">· Baby A/S</span></h3>
+              <span class="text-xs font-semibold text-forest bg-sage px-2.5 py-0.5 rounded-full w-fit">Sep 2025 – Okt 2026</span>
+            </div>
+            <p class="text-sm text-muted mt-1.5">Fuld tid på vigtigste projekt hidtil – nu fuldt opladet og klar til næste kapitel.</p>
+          </article>
+
+          <!-- Odense Kommune SoMe-manager -->
+          <article class="print-break-avoid pb-5 border-b border-hairline/80">
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 mb-2">
+              <div>
+                <h3 class="font-semibold text-ink text-base">Kommunikationskonsulent og SoMe-manager</h3>
+                <p class="text-xs sm:text-sm text-muted">Odense Kommune · Borgmesterforvaltningen</p>
+              </div>
+              <span class="text-xs font-semibold text-forest bg-sage px-2.5 py-0.5 rounded-full w-fit">Aug 2024 – Aug 2025</span>
+            </div>
+            <ul class="list-disc pl-5 space-y-1 text-sm text-muted marker:text-forest">
+              <li>Overordnet ansvar for Odense Kommunes SoMe-hovedkanaler – både indholdsmæssigt, teknisk og strategisk.</li>
+              <li>Ledelse og redaktionelt ansvar for kommunens øvrige SoMe-redaktører.</li>
+              <li>Bidrag til øvrige kommunikationsindsatser og kampagner på tværs i forvaltningen.</li>
+            </ul>
+          </article>
+
+          <!-- GetWhy -->
+          <article class="print-break-avoid pb-5 border-b border-hairline/80">
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 mb-2">
+              <div>
+                <h3 class="font-semibold text-ink text-base">Customer Insights Specialist</h3>
+                <p class="text-xs sm:text-sm text-muted">GetWhy · Freelance</p>
+              </div>
+              <span class="text-xs font-semibold text-forest bg-sage px-2.5 py-0.5 rounded-full w-fit">Jul 2023 – Sep 2023</span>
+            </div>
+            <ul class="list-disc pl-5 space-y-1 text-sm text-muted marker:text-forest">
+              <li>Gennemgang og kvalitativ analyse af interviewmateriale baseret på antropologiske og UX-analysemetoder.</li>
+              <li>Afrapportering og fremlæggelse af resultater til kunden med værdifuld indsigt til videre drift og forretningsudvikling.</li>
+            </ul>
+          </article>
+
+          <!-- Odense Kommune Børn og Unge -->
+          <article class="print-break-avoid pb-5 border-b border-hairline/80">
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 mb-2">
+              <div>
+                <h3 class="font-semibold text-ink text-base">Kommunikationskonsulent</h3>
+                <p class="text-xs sm:text-sm text-muted">Odense Kommune · Børn- og Ungeforvaltningen</p>
+              </div>
+              <span class="text-xs font-semibold text-forest bg-sage px-2.5 py-0.5 rounded-full w-fit">Aug 2022 – Feb 2023</span>
+            </div>
+            <ul class="list-disc pl-5 space-y-1 text-sm text-muted marker:text-forest">
+              <li>Strategisk kommunikation – både internt og eksternt.</li>
+              <li>Kommunikation og kampagner i forbindelse med en 10-årig projektindsats for teknologiforståelse og digital dannelse for børn og unge i Odense.</li>
+              <li>Ansvarlig for SoMe og content samt Sitecore CMS, hjemmeside og digital formidling.</li>
+            </ul>
+          </article>
+
+          <!-- Odense Kommune Studentermedhjælper -->
+          <article class="print-break-avoid">
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 mb-2">
+              <div>
+                <h3 class="font-semibold text-ink text-base">Studentermedhjælper</h3>
+                <p class="text-xs sm:text-sm text-muted">Odense Kommune · Borgmesterforvaltningen</p>
+              </div>
+              <span class="text-xs font-semibold text-forest bg-sage px-2.5 py-0.5 rounded-full w-fit">Okt 2020 – Jun 2022</span>
+            </div>
+            <ul class="list-disc pl-5 space-y-1 text-sm text-muted marker:text-forest">
+              <li>Digital kommunikation, webkommunikation og formidling samt kampagner og lettere grafisk arbejde.</li>
+              <li>Intern kommunikation og udvikling af e-læringsforløb.</li>
+              <li>On-page og teknisk søgemaskineoptimering (SEO), Sitecore CMS og webanalyse.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+
+      <!-- Uddannelse -->
+      <div class="pt-4 border-t border-hairline">
+        <h2 class="text-xs uppercase tracking-[0.2em] font-semibold text-forest mb-5">Uddannelse</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <article class="bg-white rounded-2xl p-5 border border-hairline print-break-avoid">
+            <div class="flex items-center justify-between text-xs mb-2">
+              <span class="font-semibold text-forest">2020 – 2022</span>
+              <span class="text-muted">Syddansk Universitet (SDU)</span>
+            </div>
+            <h3 class="font-serif text-lg font-medium text-ink mb-1.5">Cand.merc. Brand Management &amp; Marketing Communication</h3>
+            <p class="text-xs sm:text-sm text-muted leading-relaxed">
+              Sociokulturelle perspektiver på forbrugere, brands og markeder. Speciale i samarbejde med <strong class="text-ink">Det Kollektive Klædeskab</strong> om bæredygtigt forbrug af tøj og nye ejerskabsformer.
+            </p>
+          </article>
+
+          <article class="bg-white rounded-2xl p-5 border border-hairline print-break-avoid">
+            <div class="flex items-center justify-between text-xs mb-2">
+              <span class="font-semibold text-forest">2019 – 2020</span>
+              <span class="text-muted">Strasbourg, Frankrig</span>
+            </div>
+            <h3 class="font-serif text-lg font-medium text-ink mb-1.5">Udvekslingssemester · EM Strasbourg Business School</h3>
+            <p class="text-xs sm:text-sm text-muted leading-relaxed">
+              Fag i Sustainable Marketing, Strategic Brand Management &amp; Digital Divide samt antropologisk feltarbejde om bæredygtig samkørsel via BlaBlaCar.
+            </p>
+          </article>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       MODAL 1: INTERACTIVE STORY VIEWER (9:16 VERTICAL CARD)
+  ====================================================================== -->
+  <div id="story-modal" role="dialog" aria-modal="true" aria-label="Story-visning" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/90 backdrop-blur-sm p-2 sm:p-4">
+    <!-- Close Button (Desktop outside) -->
+    <button type="button" onclick="closeStory()" aria-label="Luk Story" class="hidden sm:flex fixed top-5 right-6 w-10 h-10 rounded-full bg-white/15 hover:bg-white/25 text-white items-center justify-center transition-colors">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+    </button>
+
+    <!-- Prev / Next Highlight Arrows (Desktop) -->
+    <button type="button" onclick="prevStorySlide()" aria-label="Forrige slide" class="hidden md:flex mr-4 w-10 h-10 rounded-full bg-white/15 hover:bg-white/25 text-white items-center justify-center transition-colors">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" /></svg>
+    </button>
+
+    <!-- 9:16 Phone Story Card -->
+    <div id="story-card" class="relative w-full max-w-[400px] h-[88vh] max-h-[720px] rounded-3xl overflow-hidden shadow-modal flex flex-col justify-between select-none bg-forest text-white">
+
+      <!-- Floating Emoji Layer -->
+      <div id="story-emoji-layer" class="absolute inset-0 pointer-events-none z-30 overflow-hidden"></div>
+
+      <!-- Top Progress Bars + Header -->
+      <div class="relative z-20 p-3.5 pt-3 bg-gradient-to-b from-black/45 to-transparent">
+        <div id="story-progress-bars" class="flex gap-1 mb-3"></div>
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-2.5">
+            <div class="w-8 h-8 rounded-full overflow-hidden border border-white/50 bg-sage flex-shrink-0">
+              <img src="https://media.licdn.com/dms/image/v2/D4D03AQESLaTkn1KHVw/profile-displayphoto-shrink_800_800/B4DZaNTMzJGcAc-/0/1746127343951?e=1798070400&v=beta&t=17ab7r6hh4aKJEdbf4hehEBd-xx1aLL_ggPXIWd_gy8" alt="" class="w-full h-full object-cover" />
+            </div>
+            <div>
+              <p class="text-xs font-semibold leading-tight flex items-center gap-1.5">
+                <span id="story-header-title">Om mig</span>
+                <span id="story-header-time" class="text-white/70 font-normal">Nu</span>
+              </p>
+              <p class="text-[11px] text-white/75">emma.enemark</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <button id="story-pause-btn" type="button" onclick="toggleStoryPause()" aria-label="Pause eller afspil" class="p-1.5 rounded-full hover:bg-white/15 transition-colors">
+              <svg id="story-icon-pause" class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+              <svg id="story-icon-play" class="w-4 h-4 hidden" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            </button>
+            <button type="button" onclick="closeStory()" aria-label="Luk" class="p-1.5 rounded-full hover:bg-white/15 transition-colors">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tap Zones (Left 30% Back, Right 70% Next) -->
+      <div class="absolute inset-0 z-10 flex">
+        <div class="w-[30%] h-full cursor-pointer" onclick="prevStorySlide()"></div>
+        <div class="w-[70%] h-full cursor-pointer" onclick="nextStorySlide()"></div>
+      </div>
+
+      <!-- Slide Content -->
+      <div id="story-content" class="relative z-0 flex-1 flex flex-col justify-center px-7 py-6">
+        <!-- Populated by JS -->
+      </div>
+
+      <!-- Bottom Reply & Emoji Reactions -->
+      <div class="relative z-20 p-3.5 bg-gradient-to-t from-black/55 to-transparent flex items-center gap-2">
+        <button
+          type="button"
+          onclick="replyToCurrentStory()"
+          class="flex-1 text-left px-4 py-2.5 rounded-full border border-white/40 bg-black/20 text-xs text-white/90 hover:bg-black/35 transition-colors"
+        >
+          Svar Emma...
+        </button>
+        <div class="flex items-center gap-1">
+          <button type="button" onclick="sendStoryEmoji('💚')" class="w-9 h-9 rounded-full hover:bg-white/15 flex items-center justify-center text-lg transition-transform active:scale-125">💚</button>
+          <button type="button" onclick="sendStoryEmoji('🔥')" class="w-9 h-9 rounded-full hover:bg-white/15 flex items-center justify-center text-lg transition-transform active:scale-125">🔥</button>
+          <button type="button" onclick="sendStoryEmoji('👏')" class="w-9 h-9 rounded-full hover:bg-white/15 flex items-center justify-center text-lg transition-transform active:scale-125">👏</button>
+          <button type="button" onclick="sendStoryEmoji('☕')" class="w-9 h-9 rounded-full hover:bg-white/15 flex items-center justify-center text-lg transition-transform active:scale-125">☕</button>
+        </div>
+      </div>
+    </div>
+
+    <button type="button" onclick="nextStorySlide()" aria-label="Næste slide" class="hidden md:flex ml-4 w-10 h-10 rounded-full bg-white/15 hover:bg-white/25 text-white items-center justify-center transition-colors">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" /></svg>
+    </button>
+  </div>
+
+  <!-- =====================================================================
+       MODAL 2: INTERACTIVE INSTAGRAM POST LIGHTBOX (CAROUSEL + COMMENTS)
+  ====================================================================== -->
+  <div id="post-modal" role="dialog" aria-modal="true" aria-label="Opslag" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-2 sm:p-6">
+    <!-- Close Button -->
+    <button type="button" onclick="closePostModal()" aria-label="Luk opslag" class="fixed top-4 right-5 z-50 w-9 h-9 rounded-full bg-black/50 sm:bg-white/15 hover:bg-white/25 text-white flex items-center justify-center transition-colors">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+    </button>
+
+    <div class="relative w-full max-w-4xl max-h-[92vh] bg-white rounded-2xl overflow-hidden shadow-modal flex flex-col md:flex-row">
+      <!-- Left: Visual Carousel -->
+      <div id="post-media-container" ondblclick="triggerDoubleTapLike()" class="relative w-full md:w-[55%] aspect-square bg-paper flex-shrink-0 select-none overflow-hidden">
+        <div id="post-slide-stage" class="w-full h-full"></div>
+
+        <!-- Double-tap Heart Burst -->
+        <div id="post-heart-burst" class="pointer-events-none absolute inset-0 flex items-center justify-center hidden">
+          <svg class="w-24 h-24 text-white drop-shadow-lg" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+          </svg>
+        </div>
+
+        <!-- Carousel Prev/Next Controls -->
+        <button id="post-prev-btn" type="button" onclick="changePostSlide(-1)" aria-label="Forrige slide" class="hidden absolute left-3 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-black/45 hover:bg-black/65 text-white flex items-center justify-center transition-colors">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" /></svg>
+        </button>
+        <button id="post-next-btn" type="button" onclick="changePostSlide(1)" aria-label="Næste slide" class="hidden absolute right-3 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-black/45 hover:bg-black/65 text-white flex items-center justify-center transition-colors">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" /></svg>
+        </button>
+
+        <!-- Carousel Dots -->
+        <div id="post-dots" class="hidden absolute bottom-3 left-1/2 -translate-x-1/2 flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-black/30 backdrop-blur-sm"></div>
+      </div>
+
+      <!-- Right: Caption, Comments & Action Bar -->
+      <div class="flex-1 flex flex-col min-h-0 max-h-[48vh] md:max-h-[540px] border-t md:border-t-0 md:border-l border-hairline">
+        <!-- Post Header -->
+        <div class="flex items-center justify-between px-4 py-3 border-b border-hairline">
+          <div class="flex items-center gap-2.5">
+            <div class="w-8 h-8 rounded-full overflow-hidden bg-sage flex-shrink-0 border border-hairline">
+              <img src="https://media.licdn.com/dms/image/v2/D4D03AQESLaTkn1KHVw/profile-displayphoto-shrink_800_800/B4DZaNTMzJGcAc-/0/1746127343951?e=1798070400&v=beta&t=17ab7r6hh4aKJEdbf4hehEBd-xx1aLL_ggPXIWd_gy8" alt="" class="w-full h-full object-cover" />
+            </div>
+            <div>
+              <p class="text-xs font-semibold text-ink leading-tight">emma.enemark</p>
+              <p id="post-location" class="text-[11px] text-muted leading-tight"></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Scrollable Caption + Comments -->
+        <div id="post-comments-scroll" class="flex-1 overflow-y-auto px-4 py-3.5 space-y-4 text-sm">
+          <!-- Caption -->
+          <div class="flex gap-2.5">
+            <div class="w-7 h-7 rounded-full overflow-hidden bg-sage flex-shrink-0 mt-0.5">
+              <img src="https://media.licdn.com/dms/image/v2/D4D03AQESLaTkn1KHVw/profile-displayphoto-shrink_800_800/B4DZaNTMzJGcAc-/0/1746127343951?e=1798070400&v=beta&t=17ab7r6hh4aKJEdbf4hehEBd-xx1aLL_ggPXIWd_gy8" alt="" class="w-full h-full object-cover" />
+            </div>
+            <div class="text-xs sm:text-[13px] leading-relaxed">
+              <span class="font-semibold text-ink mr-1">emma.enemark</span>
+              <span id="post-caption" class="text-ink"></span>
+              <p id="post-hashtags" class="text-forest/90 mt-1.5 font-medium"></p>
+            </div>
+          </div>
+
+          <!-- Comments List -->
+          <div id="post-comments-list" class="space-y-3 pt-2 border-t border-hairline/70"></div>
+        </div>
+
+        <!-- Action Bar -->
+        <div class="px-4 py-2.5 border-t border-hairline bg-white">
+          <div class="flex items-center justify-between mb-1.5">
+            <div class="flex items-center gap-3.5">
+              <button id="post-like-btn" type="button" onclick="togglePostLike()" aria-label="Synes godt om" class="hover:opacity-70 transition-transform active:scale-125">
+                <svg id="post-like-icon" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                </svg>
+              </button>
+              <button type="button" onclick="document.getElementById('post-comment-input').focus()" aria-label="Kommenter" class="hover:opacity-70">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+                </svg>
+              </button>
+              <button type="button" onclick="copyText('https://emmaenemark.dk', 'Link til emmaenemark.dk kopieret!')" aria-label="Del" class="hover:opacity-70">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
+                </svg>
+              </button>
+            </div>
+            <button id="post-save-btn" type="button" onclick="togglePostSave()" aria-label="Gem opslag" class="hover:opacity-70">
+              <svg id="post-save-icon" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z" />
+              </svg>
+            </button>
+          </div>
+          <p id="post-likes-count" class="text-xs font-semibold text-ink"></p>
+        </div>
+
+        <!-- Add Comment Form -->
+        <form id="post-comment-form" class="flex items-center gap-2 px-4 py-2.5 border-t border-hairline bg-white">
+          <input
+            id="post-comment-input"
+            type="text"
+            placeholder="Tilføj en kommentar..."
+            class="flex-1 text-xs sm:text-sm bg-transparent focus:outline-none text-ink placeholder:text-muted"
+            autocomplete="off"
+          />
+          <button type="submit" class="text-xs font-semibold text-forest hover:text-forest-dark">Slå op</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       MODAL 3: INTERACTIVE "SEND DM" CHAT MODAL
+  ====================================================================== -->
+  <div id="dm-modal" role="dialog" aria-modal="true" aria-label="Send DM til Emma" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/60 backdrop-blur-sm p-3 sm:p-4">
+    <div class="w-full max-w-md bg-white rounded-3xl overflow-hidden shadow-modal border border-hairline flex flex-col max-h-[85vh]">
+      <!-- DM Header -->
+      <div class="px-5 py-4 border-b border-hairline flex items-center justify-between bg-white">
+        <div class="flex items-center gap-3">
+          <div class="relative">
+            <div class="w-10 h-10 rounded-full overflow-hidden bg-sage border border-hairline">
+              <img src="https://media.licdn.com/dms/image/v2/D4D03AQESLaTkn1KHVw/profile-displayphoto-shrink_800_800/B4DZaNTMzJGcAc-/0/1746127343951?e=1798070400&v=beta&t=17ab7r6hh4aKJEdbf4hehEBd-xx1aLL_ggPXIWd_gy8" alt="" class="w-full h-full object-cover" />
+            </div>
+            <span class="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-emerald-500 border-2 border-white"></span>
+          </div>
+          <div>
+            <p class="text-sm font-semibold text-ink leading-tight">Emma Enemark</p>
+            <p class="text-xs text-emerald-600 font-medium">Aktiv nu · Odense</p>
+          </div>
+        </div>
+        <button type="button" onclick="closeDmModal()" aria-label="Luk chat" class="p-1.5 rounded-full text-muted hover:bg-neutral-100 hover:text-ink transition-colors">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+        </button>
+      </div>
+
+      <!-- Messages Area -->
+      <div id="dm-messages" class="flex-1 overflow-y-auto p-4 space-y-3 bg-surface">
+        <!-- Populated dynamically -->
+      </div>
+
+      <!-- Quick Reply Chips -->
+      <div class="px-4 py-3 bg-white border-t border-hairline space-y-2.5">
+        <p class="text-[11px] font-semibold uppercase tracking-wider text-muted">Hurtige spørgsmål</p>
+        <div class="flex flex-wrap gap-1.5">
+          <button type="button" onclick="handleDmQuickReply('roles')" class="px-3 py-1.5 rounded-full bg-sage text-forest text-xs font-semibold hover:bg-forest hover:text-white transition-colors">
+            Hvilke roller søger du? 🎯
+          </button>
+          <button type="button" onclick="handleDmQuickReply('strength')" class="px-3 py-1.5 rounded-full bg-sage text-forest text-xs font-semibold hover:bg-forest hover:text-white transition-colors">
+            Hvad er din største styrke? ✨
+          </button>
+          <button type="button" onclick="handleDmQuickReply('coffee')" class="px-3 py-1.5 rounded-full bg-sage text-forest text-xs font-semibold hover:bg-forest hover:text-white transition-colors">
+            Skal vi tage en kaffe? ☕
+          </button>
+        </div>
+      </div>
+
+      <!-- Direct Email Footer -->
+      <div class="p-3.5 bg-paper border-t border-hairline flex items-center gap-2">
+        <button
+          type="button"
+          onclick="copyText('hej@emmaenemark.dk', 'Kopieret! hej@emmaenemark.dk')"
+          class="flex-1 py-2.5 px-3 rounded-xl bg-white border border-hairline text-xs font-semibold text-ink hover:bg-neutral-50 transition-colors"
+        >
+          Kopiér hej@emmaenemark.dk
+        </button>
+        <a
+          href="mailto:hej@emmaenemark.dk?subject=Hej%20Emma%20%E2%80%94%20Skal%20vi%20tage%20en%20kaffe%3F"
+          class="flex-1 py-2.5 px-3 rounded-xl bg-forest text-white text-xs font-semibold text-center hover:bg-forest-dark transition-colors"
+        >
+          Åbn mailprogram
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       TOAST NOTIFICATION
+  ====================================================================== -->
+  <div id="toast" role="status" aria-live="polite" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[60] px-5 py-2.5 rounded-full bg-ink text-white text-xs sm:text-sm font-medium shadow-lg opacity-0 pointer-events-none transition-opacity duration-300">
+    Kopieret!
+  </div>
+
+  <!-- =====================================================================
+       APPLICATION JAVASCRIPT
+  ====================================================================== -->
+  <script>
+    const PORTRAIT_URL = 'https://media.licdn.com/dms/image/v2/D4D03AQESLaTkn1KHVw/profile-displayphoto-shrink_800_800/B4DZaNTMzJGcAc-/0/1746127343951?e=1798070400&v=beta&t=17ab7r6hh4aKJEdbf4hehEBd-xx1aLL_ggPXIWd_gy8';
+
+    // Set copyright year
+    document.querySelectorAll('.js-year').forEach(el => el.textContent = new Date().getFullYear());
+
+    // =========================================================================
+    // 1. VIEW TOGGLE: SoMe-visning <-> Hurtigt HR-CV
+    // =========================================================================
+    function setView(mode) {
+      const someView = document.getElementById('some-view');
+      const hrView = document.getElementById('hr-view');
+      const btnSome = document.getElementById('btn-view-some');
+      const btnHr = document.getElementById('btn-view-hr');
+
+      if (mode === 'hr') {
+        someView.classList.add('hidden');
+        hrView.classList.remove('hidden');
+        btnHr.classList.add('bg-white', 'text-ink', 'shadow-sm');
+        btnHr.classList.remove('text-muted');
+        btnHr.setAttribute('aria-selected', 'true');
+        btnSome.classList.remove('bg-white', 'text-ink', 'shadow-sm');
+        btnSome.classList.add('text-muted');
+        btnSome.setAttribute('aria-selected', 'false');
+      } else {
+        hrView.classList.add('hidden');
+        someView.classList.remove('hidden');
+        btnSome.classList.add('bg-white', 'text-ink', 'shadow-sm');
+        btnSome.classList.remove('text-muted');
+        btnSome.setAttribute('aria-selected', 'true');
+        btnHr.classList.remove('bg-white', 'text-ink', 'shadow-sm');
+        btnHr.classList.add('text-muted');
+        btnHr.setAttribute('aria-selected', 'false');
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // =========================================================================
+    // 2. TOAST & CLIPBOARD HELPER
+    // =========================================================================
+    let toastTimer = null;
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.classList.remove('opacity-0');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.add('opacity-0'), 2500);
+    }
+
+    function copyText(text, message) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast(message);
+      } catch (e) {
+        if (navigator.clipboard) navigator.clipboard.writeText(text).then(() => showToast(message));
+      } finally {
+        document.body.removeChild(ta);
+      }
+    }
+
+    // =========================================================================
+    // 3. STORY HIGHLIGHTS DATA & INTERACTIVE VIEWER
+    // =========================================================================
+    const highlightsData = [
+      {
+        id: 'om-mig',
+        label: 'Om mig',
+        bg: 'bg-sage text-forest',
+        icon: `<svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>`,
+        slides: [
+          {
+            bg: 'from-[#2D4F3C] via-[#233E2F] to-[#1A2D23]',
+            pill: 'OM MIG · 01/03',
+            title: 'Hej du! 👋',
+            body: 'Her finder du en kommunikatør, der favner bredt. Jeg har arbejdet med kommunikation, sociale medier, marketing, web og mennesker de sidste mange år.',
+            footer: '📍 Odense · Cand.merc.'
+          },
+          {
+            bg: 'from-[#C46B48] via-[#A95637] to-[#7D3D25]',
+            pill: 'SUPERKRAFT · 02/03',
+            title: 'Krydsfeltet mellem strategi, ord & antropologi',
+            body: 'Jeg kan både tænke strategisk, skrive skarpt, lege med formaterne, spotte den gode historie og få den omsat til noget, man faktisk kan mærke.',
+            footer: 'Strategi + Content + Mennesker'
+          },
+          {
+            bg: 'from-[#2D4F3C] via-[#3A634C] to-[#223C2D]',
+            pill: 'MOTIVATION · 03/03',
+            title: 'Kommunikation, der kan mærkes 💚',
+            body: 'Det, der motiverer mig allermest, er at bygge fællesskaber gennem formidling i en organisation med hjerte for det, de laver.',
+            footer: 'Klar til næste kapitel'
+          }
+        ]
+      },
+      {
+        id: 'odense',
+        label: 'Odense',
+        bg: 'bg-terracotta-soft text-terracotta',
+        icon: `<svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z"/></svg>`,
+        slides: [
+          {
+            bg: 'from-[#213B2C] to-[#2D4F3C]',
+            pill: 'AUG 2024 – AUG 2025',
+            title: 'SoMe-manager i Borgmesterforvaltningen',
+            body: 'Overordnet ansvar for Odense Kommunes SoMe-hovedkanaler – både indholdsmæssigt, teknisk og strategisk – samt ledelse og redaktionelt ansvar for øvrige SoMe-redaktører.',
+            footer: 'Odense Kommune · Fuldtid'
+          },
+          {
+            bg: 'from-[#B85D3B] to-[#8C4328]',
+            pill: 'AUG 2022 – FEB 2023',
+            title: 'Børn- og Ungeforvaltningen',
+            body: 'Strategisk intern og ekstern kommunikation samt kampagner for en 10-årig projektindsats om teknologiforståelse og digital dannelse. Ansvarlig for SoMe, content og Sitecore CMS.',
+            footer: 'Odense Kommune · Fuldtid'
+          },
+          {
+            bg: 'from-[#334139] to-[#1D2621]',
+            pill: 'OKT 2020 – JUN 2022',
+            title: 'Studentermedhjælper i Borgmesterforvaltningen',
+            body: 'Digital kommunikation, kampagner, lettere grafisk arbejde, intern kommunikation, e-læringsforløb, on-page & teknisk SEO, Sitecore CMS og webanalyse.',
+            footer: 'Odense Kommune · Studiejob'
+          }
+        ]
+      },
+      {
+        id: 'getwhy',
+        label: 'GetWhy',
+        bg: 'bg-sand text-ink',
+        icon: `<svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>`,
+        slides: [
+          {
+            bg: 'from-[#2B332E] to-[#1A1F1C]',
+            pill: 'GETWHY · JUL–SEP 2023',
+            title: 'Customer Insights Specialist',
+            body: 'Freelance-rolle med gennemgang og kvalitativ analyse af interviewmateriale baseret på antropologiske og UX-analysemetoder.',
+            footer: 'Antropologi + UX'
+          },
+          {
+            bg: 'from-[#2D4F3C] to-[#1E3629]',
+            pill: 'FRA INDSIGT TIL VÆRDI',
+            title: 'Afrapportering & kundesparring',
+            body: 'Fremlæggelse af skarpe, menneskelige indsigter til kunden, som direkte kunne bruges til videre drift, positionering og forretningsudvikling.',
+            footer: 'GetWhy · Freelance'
+          }
+        ]
+      },
+      {
+        id: 'sdu',
+        label: 'SDU & Fr.',
+        bg: 'bg-sage text-forest',
+        icon: `<svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/></svg>`,
+        slides: [
+          {
+            bg: 'from-[#2D4F3C] to-[#1A2E23]',
+            pill: 'SDU · 2020–2022',
+            title: 'Cand.merc. Brand Management & Marketing Communication',
+            body: 'Fokus på marketing- og kommunikationsprocesser på brandniveau med afsæt i sociokulturelle perspektiver, Consumption Studies og Market Ethnography.',
+            footer: 'Syddansk Universitet'
+          },
+          {
+            bg: 'from-[#C46B48] to-[#8F472B]',
+            pill: 'SPECIALE · 2022',
+            title: 'Det Kollektive Klædeskab',
+            body: 'Kandidatspeciale i samarbejde med Det Kollektive Klædeskab om bæredygtigt forbrug af tøj, cirkulære modeller og nye ejerskabsformer.',
+            footer: 'Bæredygtigt forbrug'
+          },
+          {
+            bg: 'from-[#3A4D63] to-[#233040]',
+            pill: 'UDVEKSLING · 2019–2020',
+            title: 'EM Strasbourg Business School 🇫🇷',
+            body: 'Sustainable Marketing, Strategic Brand Management & Digital Divide – plus antropologisk feltarbejde om bæredygtig samkørsel via BlaBlaCar.',
+            footer: 'Strasbourg, Frankrig'
+          }
+        ]
+      },
+      {
+        id: 'vaerktoej',
+        label: 'Værktøj',
+        bg: 'bg-terracotta-soft text-terracotta',
+        icon: `<svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>`,
+        slides: [
+          {
+            bg: 'from-[#2D4F3C] to-[#1B3326]',
+            pill: 'STRATEGISK VÆRKTØJSKASSE',
+            title: 'Strategi, SoMe & Mennesker',
+            body: 'SoMe-strategi · Redaktionel ledelse · Kampagneudvikling · Brand Management · Storytelling · Kvalitativ forbruger- & UX-indsigt.',
+            footer: 'Helhedsorienteret profil'
+          },
+          {
+            bg: 'from-[#2A2E2B] to-[#171A18]',
+            pill: 'TEKNISK VÆRKTØJSKASSE',
+            title: 'Web, SEO & AI-workflows',
+            body: 'Sitecore CMS · On-page & teknisk SEO · Webanalyse · Lettere grafisk produktion · E-læringsforløb · Moderne AI/Claude-workflows.',
+            footer: 'Fra idé til publicering'
+          }
+        ]
+      },
+      {
+        id: 'baby',
+        label: 'Baby A/S',
+        bg: 'bg-sand text-forest',
+        icon: `<svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"/></svg>`,
+        slides: [
+          {
+            bg: 'from-[#C46B48] to-[#964D31]',
+            pill: 'SEP 2025 – OKT 2026',
+            title: 'Barsel hos Baby A/S 👶',
+            body: '1 år og 2 mdr. med højintensiv projektledelse, krisekommunikation kl. 03.14 og stakeholder management på højt niveau. You\'re welcome, samfundet.',
+            footer: 'Årets vigtigste projekt'
+          },
+          {
+            bg: 'from-[#2D4F3C] to-[#1D3528]',
+            pill: 'STATUS NU',
+            title: 'Fuldt opladet & klar! 💚',
+            body: 'Nu er jeg klar til at bringe energi, strategi og stærk formidling ind i et nyt team i Odense eller omegn.',
+            footer: 'Send en DM eller mail'
+          }
+        ]
+      }
+    ];
+
+    const viewedHighlights = new Set();
+    let currentHighlightIdx = 0;
+    let currentSlideIdx = 0;
+    let storyPaused = false;
+    let storyRaf = null;
+    let storyStartTime = 0;
+    let storyElapsed = 0;
+    const STORY_DURATION = 6000;
+
+    function renderHighlights() {
+      const container = document.getElementById('highlights-row');
+      container.innerHTML = highlightsData.map((h, idx) => {
+        const isViewed = viewedHighlights.has(h.id);
+        return `
+          <button type="button" onclick="openStory(${idx})" class="flex flex-col items-center gap-1.5 flex-shrink-0 group focus:outline-none">
+            <div class="${isViewed ? 'ig-ring-viewed' : 'ig-ring'} p-[2.5px] rounded-full transition-transform group-hover:scale-105">
+              <div class="bg-white p-[2.5px] rounded-full">
+                <div class="w-16 h-16 sm:w-[74px] sm:h-[74px] rounded-full ${h.bg} flex items-center justify-center">
+                  ${h.icon}
+                </div>
+              </div>
+            </div>
+            <span class="text-xs font-medium text-ink max-w-[76px] truncate">${h.label}</span>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function openStory(highlightIdx) {
+      currentHighlightIdx = highlightIdx;
+      currentSlideIdx = 0;
+      storyPaused = false;
+      updatePauseIcon();
+      document.getElementById('story-modal').classList.remove('hidden');
+      document.getElementById('story-modal').classList.add('flex');
+      document.body.style.overflow = 'hidden';
+      renderStorySlide();
+    }
+
+    function closeStory() {
+      cancelAnimationFrame(storyRaf);
+      document.getElementById('story-modal').classList.add('hidden');
+      document.getElementById('story-modal').classList.remove('flex');
+      document.body.style.overflow = '';
+      renderHighlights();
+    }
+
+    function renderStorySlide() {
+      cancelAnimationFrame(storyRaf);
+      const h = highlightsData[currentHighlightIdx];
+      const slide = h.slides[currentSlideIdx];
+      viewedHighlights.add(h.id);
+
+      const card = document.getElementById('story-card');
+      card.className = `relative w-full max-w-[400px] h-[88vh] max-h-[720px] rounded-3xl overflow-hidden shadow-modal flex flex-col justify-between select-none text-white bg-gradient-to-br ${slide.bg}`;
+
+      document.getElementById('story-header-title').textContent = h.label;
+      document.getElementById('story-header-time').textContent = `${currentSlideIdx + 1}/${h.slides.length}`;
+
+      // Progress bars
+      const bars = document.getElementById('story-progress-bars');
+      bars.innerHTML = h.slides.map((_, i) => `
+        <div class="h-[2.5px] flex-1 rounded-full bg-white/30 overflow-hidden">
+          <div id="story-bar-${i}" class="h-full bg-white transition-none" style="width: ${i < currentSlideIdx ? '100%' : '0%'}"></div>
+        </div>
+      `).join('');
+
+      // Content
+      document.getElementById('story-content').innerHTML = `
+        <div class="space-y-5">
+          <span class="inline-block px-3 py-1 rounded-full bg-white/15 backdrop-blur-sm text-[11px] font-semibold tracking-[0.14em] uppercase">
+            ${slide.pill}
+          </span>
+          <h2 class="font-serif text-3xl sm:text-[2.1rem] font-medium leading-tight">
+            ${slide.title}
+          </h2>
+          <p class="text-sm sm:text-base text-white/90 leading-relaxed">
+            ${slide.body}
+          </p>
+          <div class="pt-4">
+            <span class="inline-flex items-center px-3.5 py-1.5 rounded-full bg-black/20 border border-white/15 text-xs font-medium text-white/90">
+              ${slide.footer}
+            </span>
+          </div>
+        </div>
+      `;
+
+      storyElapsed = 0;
+      storyStartTime = performance.now();
+      if (!storyPaused) tickStory();
+    }
+
+    function tickStory() {
+      const now = performance.now();
+      const progress = Math.min((storyElapsed + (now - storyStartTime)) / STORY_DURATION, 1);
+      const bar = document.getElementById(`story-bar-${currentSlideIdx}`);
+      if (bar) bar.style.width = `${progress * 100}%`;
+
+      if (progress >= 1) {
+        nextStorySlide();
+      } else if (!storyPaused) {
+        storyRaf = requestAnimationFrame(tickStory);
+      }
+    }
+
+    function toggleStoryPause() {
+      if (storyPaused) {
+        storyPaused = false;
+        storyStartTime = performance.now();
+        tickStory();
+      } else {
+        storyPaused = true;
+        storyElapsed += performance.now() - storyStartTime;
+        cancelAnimationFrame(storyRaf);
+      }
+      updatePauseIcon();
+    }
+
+    function updatePauseIcon() {
+      document.getElementById('story-icon-pause').classList.toggle('hidden', storyPaused);
+      document.getElementById('story-icon-play').classList.toggle('hidden', !storyPaused);
+    }
+
+    function nextStorySlide() {
+      const h = highlightsData[currentHighlightIdx];
+      if (currentSlideIdx < h.slides.length - 1) {
+        currentSlideIdx++;
+        renderStorySlide();
+      } else if (currentHighlightIdx < highlightsData.length - 1) {
+        currentHighlightIdx++;
+        currentSlideIdx = 0;
+        renderStorySlide();
+      } else {
+        closeStory();
+      }
+    }
+
+    function prevStorySlide() {
+      if (currentSlideIdx > 0) {
+        currentSlideIdx--;
+        renderStorySlide();
+      } else if (currentHighlightIdx > 0) {
+        currentHighlightIdx--;
+        currentSlideIdx = highlightsData[currentHighlightIdx].slides.length - 1;
+        renderStorySlide();
+      } else {
+        renderStorySlide();
+      }
+    }
+
+    function sendStoryEmoji(emoji) {
+      const layer = document.getElementById('story-emoji-layer');
+      for (let i = 0; i < 3; i++) {
+        const span = document.createElement('span');
+        span.textContent = emoji;
+        span.className = 'floating-emoji absolute bottom-16 text-3xl';
+        span.style.left = `${20 + Math.random() * 60}%`;
+        span.style.animationDelay = `${i * 0.1}s`;
+        layer.appendChild(span);
+        setTimeout(() => span.remove(), 1500);
+      }
+    }
+
+    function replyToCurrentStory() {
+      const h = highlightsData[currentHighlightIdx];
+      closeStory();
+      openDmModal(`Hej Emma! Jeg så lige din "${h.label}"-story og vil gerne høre mere 👋`);
+    }
+
+    // =========================================================================
+    // 4. 9 ART-DIRECTED INSTAGRAM FEED POSTS & LIGHTBOX MODAL
+    // =========================================================================
+    const postsData = [
+      {
+        id: 1,
+        pinned: true,
+        isCase: true,
+        location: 'Borgmesterforvaltningen, Odense Kommune',
+        likes: 128,
+        liked: false,
+        saved: false,
+        caption: 'Et år med nøglerne til Odense Kommunes SoMe-hovedkanaler 🔑 Fra strategi og teknisk drift til redaktionel ledelse af kommunens øvrige SoMe-redaktører – plus tværgående kampagner i forvaltningen. Kommunikation i øjenhøjde til en hel by!',
+        hashtags: '#SoMeManager #OdenseKommune #StrategiskKommunikation #RedaktionelLedelse',
+        comments: [
+          { user: 'some_redaktionen', text: 'Den bedste sparringspartner når både strategi og tone-of-voice skal sidde i skabet 🙌' },
+          { user: 'rekrutterer_odense', text: 'Overordnet kanalansvar + redaktørledelse er guld værd!' }
+        ],
+        coverHtml: `
+          <div class="w-full h-full bg-forest text-paper p-3 sm:p-6 flex flex-col justify-between relative overflow-hidden">
+            <div class="flex items-center justify-between text-[9px] sm:text-[11px] uppercase tracking-[0.16em] text-sage/85 font-semibold">
+              <span>Odense Kommune</span>
+              <span>2024–25</span>
+            </div>
+            <div class="my-auto">
+              <div class="w-12 sm:w-16 h-1 bg-sage/40 rounded-full mb-2 sm:mb-3"></div>
+              <p class="font-serif text-sm sm:text-2xl leading-tight font-medium">SoMe-hovedkanaler &amp; redaktørledelse</p>
+            </div>
+            <div class="flex items-center gap-1.5 text-[9px] sm:text-xs text-sage/90">
+              <span class="px-2 py-0.5 rounded-full bg-white/10">Strategi</span>
+              <span class="px-2 py-0.5 rounded-full bg-white/10 hidden sm:inline">Ledelse</span>
+            </div>
+          </div>
+        `,
+        slides: [
+          {
+            eyebrow: 'UDFORDRING & ROLLE',
+            title: 'Én samlet stemme til en hel by',
+            bg: 'bg-paper text-ink',
+            points: [
+              'Overordnet ansvar for Odense Kommunes SoMe-hovedkanaler – indholdsmæssigt, teknisk og strategisk.',
+              'Ledelse og redaktionelt ansvar for kommunens øvrige SoMe-redaktører.',
+              'Bidrag til tværgående kommunikationsindsatser og kampagner i Borgmesterforvaltningen.'
+            ]
+          },
+          {
+            eyebrow: 'GREB, VÆRKTØJ & VÆRDI',
+            title: 'Strategisk retning & nærværende indhold',
+            bg: 'bg-sage text-forest',
+            points: [
+              'Tydelig redaktionel retning på tværs af mange fagområder og målgrupper.',
+              'Stærkere redaktionelt fællesskab og sparring mellem kommunens redaktører.',
+              'Indhold og kampagner, der engagerer borgerne i øjenhøjde.'
+            ]
+          }
+        ]
+      },
+      {
+        id: 2,
+        pinned: true,
+        isCase: true,
+        location: 'Børn- og Ungeforvaltningen, Odense Kommune',
+        likes: 94,
+        liked: false,
+        saved: false,
+        caption: 'Hvordan kommunikerer man en 10-årig indsats for teknologiforståelse og digital dannelse for børn og unge? 💡 Med stærke kampagner, skarpt SoMe-content og brugervenlig formidling i Sitecore CMS.',
+        hashtags: '#DigitalDannelse #Kampagner #SitecoreCMS #Kommunikationskonsulent',
+        comments: [
+          { user: 'digital_formidler', text: 'Elsker kombinationen af strategisk kampagne og praktisk CMS-forståelse!' }
+        ],
+        coverHtml: `
+          <div class="w-full h-full bg-terracotta-soft text-ink p-3 sm:p-6 flex flex-col justify-between relative overflow-hidden">
+            <span class="text-[9px] sm:text-[11px] uppercase tracking-[0.16em] text-terracotta font-semibold">Børn &amp; Unge · 2022–23</span>
+            <div class="my-auto">
+              <p class="font-serif text-sm sm:text-2xl leading-tight font-medium text-ink">10 år med <span class="italic text-terracotta">digital dannelse</span></p>
+            </div>
+            <div class="flex items-center gap-1.5 text-[9px] sm:text-xs text-terracotta font-medium">
+              <span class="px-2 py-0.5 rounded-full bg-white/80">Kampagner</span>
+              <span class="px-2 py-0.5 rounded-full bg-white/80 hidden sm:inline">Sitecore</span>
+            </div>
+          </div>
+        `,
+        slides: [
+          {
+            eyebrow: 'UDFORDRING & ROLLE',
+            title: 'Langsigtet dagsorden gjort nærværende',
+            bg: 'bg-paper text-ink',
+            points: [
+              'Strategisk intern og ekstern kommunikation i Børn- og Ungeforvaltningen.',
+              'Kommunikation og kampagner for en 10-årig projektindsats om teknologiforståelse for børn og unge.',
+              'Ansvarlig for SoMe, content, hjemmeside og Sitecore CMS.'
+            ]
+          },
+          {
+            eyebrow: 'GREB, VÆRKTØJ & VÆRDI',
+            title: 'Fra strategi til konkrete formater',
+            bg: 'bg-terracotta-soft text-ink',
+            points: [
+              'Samlende fortælling til både fagpersoner, forældre og borgere.',
+              'Digital formidling og struktur i Sitecore CMS.',
+              'Engagerende SoMe-indhold med blik for målgruppen.'
+            ]
+          }
+        ]
+      },
+      {
+        id: 3,
+        pinned: true,
+        isCase: false,
+        location: 'Odense, Danmark',
+        likes: 162,
+        liked: false,
+        saved: false,
+        caption: 'Hej du! 👋 Hvis du er landet her, er du måske på udkig efter en kommunikatør, der både kan tænke strategisk, skrive skarpt og forstå mennesker gennem et antropologisk blik. Jeg elsker at bygge fællesskaber i organisationer med hjerte for det, de laver 💚',
+        hashtags: '#EmmaEnemark #KommunikationDerKanMærkes #Odense #OpenToWork',
+        comments: [
+          { user: 'kollega_fyn', text: 'Varmeste anbefaling herfra – både fagligt stærk og verdens bedste kollega 💚' }
+        ],
+        coverHtml: `
+          <div class="w-full h-full relative overflow-hidden bg-sage">
+            <img src="${PORTRAIT_URL}" alt="Emma Enemark" class="w-full h-full object-cover" onerror="this.classList.add('hidden');" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/65 via-transparent to-transparent flex items-end p-2.5 sm:p-4">
+              <span class="text-[8px] sm:text-[11px] font-semibold tracking-[0.14em] uppercase text-white bg-forest/85 backdrop-blur-sm px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full">
+                Hej du! 👋
+              </span>
+            </div>
+          </div>
+        `,
+        slides: []
+      },
+      {
+        id: 4,
+        pinned: false,
+        isCase: true,
+        location: 'GetWhy · Freelance',
+        likes: 87,
+        liked: false,
+        saved: false,
+        caption: 'Fra rå brugerinterviews til skarp forretningsværdi 🔍 Som freelance Customer Insights Specialist hos GetWhy dykkede jeg ned i kvalitativt interviewmateriale med antropologiske og UX-metoder – og præsenterede indsigterne direkte for kunden.',
+        hashtags: '#GetWhy #CustomerInsights #Antropologi #UXResearch',
+        comments: [
+          { user: 'antropolog_noter', text: 'Når kvalitativ analyse faktisk lander på beslutningsbordet 👏' }
+        ],
+        coverHtml: `
+          <div class="w-full h-full bg-paper text-ink p-3 sm:p-6 flex flex-col justify-between border border-hairline/40">
+            <span class="text-[9px] sm:text-[11px] uppercase tracking-[0.16em] text-muted font-semibold">GetWhy · 2023</span>
+            <div class="my-auto bg-sand rounded-xl p-2 sm:p-3.5 border border-hairline -rotate-1">
+              <p class="font-serif text-xs sm:text-xl leading-snug text-ink">Fra rå interviews → <span class="text-forest italic">forretningsværdi</span></p>
+            </div>
+            <span class="text-[9px] sm:text-xs text-forest font-semibold">Antropologi &amp; UX</span>
+          </div>
+        `,
+        slides: [
+          {
+            eyebrow: 'UDFORDRING & ROLLE',
+            title: 'Menneskelig indsigt i skala',
+            bg: 'bg-paper text-ink',
+            points: [
+              'Gennemgang og kvalitativ analyse af omfattende interviewmateriale.',
+              'Anvendelse af antropologiske og UX-analysemetoder til at finde mønstre i adfærd.',
+              'Afrapportering og fremlæggelse direkte til kunden.'
+            ]
+          },
+          {
+            eyebrow: 'GREB, VÆRKTØJ & VÆRDI',
+            title: 'Indsigt der kan handles på',
+            bg: 'bg-sand text-ink',
+            points: [
+              'Skarp prioritering af de vigtigste kundeperspektiver.',
+              'Konkret beslutningsgrundlag til kundens videre drift og forretningsudvikling.',
+              'Stærk bro mellem forbrugerforståelse og kommerciel kommunikation.'
+            ]
+          }
+        ]
+      },
+      {
+        id: 5,
+        pinned: false,
+        isCase: true,
+        location: 'Syddansk Universitet · Det Kollektive Klædeskab',
+        likes: 112,
+        liked: false,
+        saved: false,
+        caption: 'Mit kandidatspeciale i samarbejde med Det Kollektive Klædeskab ♻️ En sociokulturel og etnografisk undersøgelse af bæredygtigt tøjforbrug, cirkulære modeller og nye ejerskabsformer.',
+        hashtags: '#CandMerc #BrandManagement #BæredygtigtForbrug #DetKollektiveKlædeskab',
+        comments: [
+          { user: 'brand_strategi', text: 'Super spændende case – cirkulært forbrug kræver virkelig kulturforståelse!' }
+        ],
+        coverHtml: `
+          <div class="w-full h-full bg-sage text-forest p-3 sm:p-6 flex flex-col justify-between">
+            <span class="text-[9px] sm:text-[11px] uppercase tracking-[0.16em] font-semibold opacity-80">Speciale · SDU</span>
+            <div class="my-auto">
+              <p class="font-serif text-sm sm:text-2xl leading-tight font-medium">Bæredygtigt tøjforbrug &amp; nye ejerskabsformer</p>
+            </div>
+            <span class="text-[9px] sm:text-xs font-medium opacity-85">Det Kollektive Klædeskab</span>
+          </div>
+        `,
+        slides: [
+          {
+            eyebrow: 'UDFORDRING & ROLLE',
+            title: 'Når ejerskab gentænkes',
+            bg: 'bg-paper text-ink',
+            points: [
+              'Cand.merc.-speciale i Brand Management & Marketing Communication på SDU.',
+              'Samarbejde med Det Kollektive Klædeskab om bæredygtigt tøjforbrug.',
+              'Sociokulturel analyse af forbrugernes motiver, vaner og barrierer.'
+            ]
+          },
+          {
+            eyebrow: 'GREB, VÆRKTØJ & VÆRDI',
+            title: 'Kulturforståelse som brandstyrke',
+            bg: 'bg-sage text-forest',
+            points: [
+              'Anvendelse af Market Ethnography og Consumption Studies i praksis.',
+              'Strategiske anbefalinger til brandpositionering og fællesskabsopbygning.',
+              'Stærkt fundament for at kommunikere bæredygtighed troværdigt.'
+            ]
+          }
+        ]
+      },
+      {
+        id: 6,
+        pinned: false,
+        isCase: true,
+        location: 'EM Strasbourg Business School, Frankrig',
+        likes: 76,
+        liked: false,
+        saved: false,
+        caption: 'Bonjour Strasbourg! 🇫🇷 Udvekslingssemester på EM Strasbourg Business School med fag i Sustainable Marketing & Strategic Brand Management – plus antropologisk feltarbejde om bæredygtig samkørsel via BlaBlaCar.',
+        hashtags: '#EMStrasbourg #Udveksling #BlaBlaCar #Feltarbejde',
+        comments: [
+          { user: 'international_outlook', text: 'Antropologisk feltarbejde i en BlaBlaCar lyder som den sejeste metode 🚗' }
+        ],
+        coverHtml: `
+          <div class="w-full h-full bg-[#2B3A4A] text-paper p-3 sm:p-6 flex flex-col justify-between">
+            <span class="text-[9px] sm:text-[11px] uppercase tracking-[0.16em] text-white/75 font-semibold">Strasbourg · 2019–20</span>
+            <div class="my-auto">
+              <p class="font-serif text-sm sm:text-2xl leading-tight font-medium italic">Bonjour, BlaBlaCar &amp; Sustainable Marketing</p>
+            </div>
+            <span class="text-[9px] sm:text-xs text-white/80">EM Business School 🇫🇷</span>
+          </div>
+        `,
+        slides: [
+          {
+            eyebrow: 'UDVEKSLING & FAG',
+            title: 'Internationale perspektiver',
+            bg: 'bg-paper text-ink',
+            points: [
+              'Business Models & New Paradigms samt Sustainable Marketing.',
+              'Strategic Brand Management og Digital Divide.',
+              'Internationalt studiemiljø på EM Strasbourg Business School.'
+            ]
+          },
+          {
+            eyebrow: 'FELTARBEJDE',
+            title: 'Bæredygtig samkørsel i praksis',
+            bg: 'bg-sand text-ink',
+            points: [
+              'Antropologisk feltarbejde om deleøkonomi og transport via BlaBlaCar.',
+              'Indsigt i tillid, fællesskab og adfærd i digitale deleplatforme.'
+            ]
+          }
+        ]
+      },
+      {
+        id: 7,
+        pinned: false,
+        isCase: false,
+        location: 'Borgmesterforvaltningen, Odense Kommune',
+        likes: 64,
+        liked: false,
+        saved: false,
+        caption: 'Her startede det hele hos Odense Kommune 💻 Næsten 2 år som studentermedhjælper med fingrene helt nede i webkommunikation, Sitecore CMS, on-page & teknisk SEO, webanalyse, kampagner og e-læring.',
+        hashtags: '#Webkommunikation #SEO #SitecoreCMS #Webanalyse #ELæring',
+        comments: [
+          { user: 'web_teamet', text: 'Guld værd med en kommunikatør, der også forstår teknisk SEO og CMS!' }
+        ],
+        coverHtml: `
+          <div class="w-full h-full bg-sand text-ink p-3 sm:p-6 flex flex-col justify-between">
+            <div class="flex items-center gap-1">
+              <span class="w-2 h-2 rounded-full bg-terracotta/70"></span>
+              <span class="w-2 h-2 rounded-full bg-forest/50"></span>
+              <span class="w-2 h-2 rounded-full bg-ink/25"></span>
+            </div>
+            <div class="my-auto">
+              <p class="font-serif text-sm sm:text-xl leading-tight font-medium">Sitecore CMS · SEO · Webanalyse &amp; e-læring</p>
+            </div>
+            <span class="text-[9px] sm:text-xs text-muted font-medium">Studiejob · 2020–22</span>
+          </div>
+        `,
+        slides: []
+      },
+      {
+        id: 8,
+        pinned: false,
+        isCase: false,
+        location: 'Baby A/S · Odense',
+        likes: 204,
+        liked: false,
+        saved: false,
+        caption: 'Indimellem børn og barsler. You\'re welcome, samfundet. 💚 1 år og 2 mdr. hos Baby A/S med skarp prioritering, krisekommunikation på alle tider af døgnet og masser af kærlighed – nu fuldt opladet til næste kapitel!',
+        hashtags: '#BabyAS #Barsel #YoureWelcomeSamfundet #KlarTilNytKapitel',
+        comments: [
+          { user: 'barsels_netvaerk', text: 'Bedste CV-linje på hele LinkedIn 😂💚' }
+        ],
+        coverHtml: `
+          <div class="w-full h-full bg-paper text-ink p-3 sm:p-6 flex flex-col justify-between border border-hairline/50">
+            <span class="text-[9px] sm:text-[11px] uppercase tracking-[0.16em] text-forest font-semibold">Baby A/S · 2025–26</span>
+            <p class="font-serif text-xs sm:text-xl italic leading-snug text-ink my-auto">
+              “Indimellem børn og barsler. You're welcome, samfundet.”
+            </p>
+            <span class="text-[10px] sm:text-xs text-forest font-semibold">💚 Fuldt opladet</span>
+          </div>
+        `,
+        slides: []
+      },
+      {
+        id: 9,
+        pinned: false,
+        isCase: false,
+        location: 'Odense & Fyn',
+        likes: 118,
+        liked: false,
+        saved: false,
+        caption: 'Hvad søger jeg nu? 🎯 En rolle inden for kommunikation, SoMe, marketing eller branding i en organisation med hjerte for det, de laver. Skriv en DM her på siden eller fang mig på hej@emmaenemark.dk – jeg giver gerne første kop kaffe!',
+        hashtags: '#NytJob #Odense #Kommunikation #SoMe #Marketing',
+        comments: [
+          { user: 'kaffe_klubben', text: 'Sæt i gang – nogen på Fyn bliver heldige! ☕' }
+        ],
+        coverHtml: `
+          <div class="w-full h-full bg-forest-dark text-paper p-3 sm:p-6 flex flex-col justify-between">
+            <span class="text-[9px] sm:text-[11px] uppercase tracking-[0.16em] text-emerald-300 font-semibold">Ledig nu</span>
+            <p class="font-serif text-sm sm:text-2xl leading-tight font-medium my-auto">
+              Klar til en organisation med hjerte for det, de laver →
+            </p>
+            <span class="text-[9px] sm:text-xs text-sage/90">hej@emmaenemark.dk</span>
+          </div>
+        `,
+        slides: []
+      }
+    ];
+
+    let activeFeedTab = 'posts';
+    let currentPostId = null;
+    let currentPostSlideIdx = 0;
+
+    function renderFeedGrid() {
+      const grid = document.getElementById('feed-grid');
+      const taggedView = document.getElementById('tagged-view');
+
+      if (activeFeedTab === 'tagged') {
+        grid.classList.add('hidden');
+        taggedView.classList.remove('hidden');
+        return;
+      }
+
+      taggedView.classList.add('hidden');
+      grid.classList.remove('hidden');
+
+      const list = activeFeedTab === 'cases' ? postsData.filter(p => p.isCase) : postsData;
+
+      grid.innerHTML = list.map(post => `
+        <button
+          type="button"
+          onclick="openPostModal(${post.id})"
+          class="group relative aspect-square w-full overflow-hidden rounded-sm sm:rounded-xl bg-paper border border-hairline/70 text-left focus:outline-none focus:ring-2 focus:ring-forest"
+        >
+          ${post.coverHtml}
+
+          <!-- Top-right Pin / Carousel Badges -->
+          <div class="absolute top-2 right-2 flex items-center gap-1 pointer-events-none">
+            ${post.pinned ? `<span class="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-black/45 backdrop-blur-sm text-white flex items-center justify-center" title="Fastgjort"><svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path d="M16 12V4h1V2H7v2h1v8l-2 2v2h5.2v6h1.6v-6H18v-2l-2-2z"/></svg></span>` : ''}
+            ${post.slides.length > 0 ? `<span class="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-black/45 backdrop-blur-sm text-white flex items-center justify-center" title="Karrusel"><svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><rect x="7" y="7" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg></span>` : ''}
+          </div>
+
+          <!-- Hover Overlay (Desktop) -->
+          <div class="absolute inset-0 bg-black/45 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-4 sm:gap-6 text-white font-semibold text-xs sm:text-sm">
+            <span class="flex items-center gap-1.5">
+              <svg class="w-4 h-4 sm:w-5 sm:h-5 fill-current" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+              ${post.likes}
+            </span>
+            <span class="flex items-center gap-1.5">
+              <svg class="w-4 h-4 sm:w-5 sm:h-5 fill-current" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
+              ${post.comments.length}
+            </span>
+          </div>
+        </button>
+      `).join('');
+    }
+
+    // Feed Tabs switching
+    document.querySelectorAll('.feed-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeFeedTab = btn.getAttribute('data-feed-tab');
+        document.querySelectorAll('.feed-tab').forEach(t => {
+          const active = t === btn;
+          t.setAttribute('aria-selected', String(active));
+          t.classList.toggle('border-ink', active);
+          t.classList.toggle('text-ink', active);
+          t.classList.toggle('border-transparent', !active);
+          t.classList.toggle('text-muted', !active);
+        });
+        renderFeedGrid();
+      });
+    });
+
+    function openPostModal(postId) {
+      currentPostId = postId;
+      currentPostSlideIdx = 0;
+      const modal = document.getElementById('post-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+      renderPostModalContent();
+    }
+
+    function closePostModal() {
+      const modal = document.getElementById('post-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+      renderFeedGrid();
+    }
+
+    function renderPostModalContent() {
+      const post = postsData.find(p => p.id === currentPostId);
+      if (!post) return;
+
+      const totalSlides = 1 + post.slides.length;
+      const stage = document.getElementById('post-slide-stage');
+
+      if (currentPostSlideIdx === 0) {
+        stage.innerHTML = post.coverHtml;
+      } else {
+        const s = post.slides[currentPostSlideIdx - 1];
+        stage.innerHTML = `
+          <div class="w-full h-full ${s.bg} p-7 sm:p-10 flex flex-col justify-center">
+            <span class="text-[11px] uppercase tracking-[0.18em] font-semibold opacity-75 mb-3">${s.eyebrow}</span>
+            <h3 class="font-serif text-2xl sm:text-3xl font-medium leading-tight mb-5">${s.title}</h3>
+            <ul class="space-y-3 text-sm sm:text-base leading-relaxed list-disc pl-5">
+              ${s.points.map(pt => `<li>${pt}</li>`).join('')}
+            </ul>
+          </div>
+        `;
+      }
+
+      // Carousel buttons & dots
+      const prevBtn = document.getElementById('post-prev-btn');
+      const nextBtn = document.getElementById('post-next-btn');
+      const dots = document.getElementById('post-dots');
+
+      if (totalSlides > 1) {
+        prevBtn.classList.toggle('hidden', currentPostSlideIdx === 0);
+        nextBtn.classList.toggle('hidden', currentPostSlideIdx === totalSlides - 1);
+        dots.classList.remove('hidden');
+        dots.innerHTML = Array.from({ length: totalSlides }, (_, i) => `
+          <span class="w-1.5 h-1.5 rounded-full ${i === currentPostSlideIdx ? 'bg-white' : 'bg-white/40'}"></span>
+        `).join('');
+      } else {
+        prevBtn.classList.add('hidden');
+        nextBtn.classList.add('hidden');
+        dots.classList.add('hidden');
+      }
+
+      // Right panel details
+      document.getElementById('post-location').textContent = post.location;
+      document.getElementById('post-caption').textContent = post.caption;
+      document.getElementById('post-hashtags').textContent = post.hashtags;
+      document.getElementById('post-likes-count').textContent = `${post.likes} synes godt om`;
+
+      // Like & Save icon states
+      const likeIcon = document.getElementById('post-like-icon');
+      likeIcon.setAttribute('fill', post.liked ? '#E11D48' : 'none');
+      likeIcon.setAttribute('stroke', post.liked ? '#E11D48' : 'currentColor');
+
+      const saveIcon = document.getElementById('post-save-icon');
+      saveIcon.setAttribute('fill', post.saved ? '#1A1A1A' : 'none');
+
+      // Comments
+      const commentsList = document.getElementById('post-comments-list');
+      commentsList.innerHTML = post.comments.map(c => `
+        <div class="text-xs sm:text-[13px] leading-relaxed">
+          <span class="font-semibold text-ink mr-1.5">@${c.user}</span>
+          <span class="text-ink/90">${c.text}</span>
+        </div>
+      `).join('');
+    }
+
+    function changePostSlide(dir) {
+      const post = postsData.find(p => p.id === currentPostId);
+      if (!post) return;
+      const total = 1 + post.slides.length;
+      currentPostSlideIdx = Math.max(0, Math.min(total - 1, currentPostSlideIdx + dir));
+      renderPostModalContent();
+    }
+
+    function togglePostLike() {
+      const post = postsData.find(p => p.id === currentPostId);
+      if (!post) return;
+      post.liked = !post.liked;
+      post.likes += post.liked ? 1 : -1;
+      renderPostModalContent();
+    }
+
+    function triggerDoubleTapLike() {
+      const post = postsData.find(p => p.id === currentPostId);
+      if (!post) return;
+      if (!post.liked) {
+        post.liked = true;
+        post.likes += 1;
+        renderPostModalContent();
+      }
+      const burst = document.getElementById('post-heart-burst');
+      burst.classList.remove('hidden', 'animate-heart-pop');
+      void burst.offsetWidth;
+      burst.classList.add('animate-heart-pop');
+      setTimeout(() => burst.classList.add('hidden'), 750);
+    }
+
+    function togglePostSave() {
+      const post = postsData.find(p => p.id === currentPostId);
+      if (!post) return;
+      post.saved = !post.saved;
+      renderPostModalContent();
+      showToast(post.saved ? 'Opslag gemt!' : 'Fjernet fra gemte');
+    }
+
+    document.getElementById('post-comment-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const input = document.getElementById('post-comment-input');
+      const text = input.value.trim();
+      if (!text) return;
+      const post = postsData.find(p => p.id === currentPostId);
+      if (!post) return;
+      post.comments.push({ user: 'dig', text });
+      input.value = '';
+      renderPostModalContent();
+      const scrollBox = document.getElementById('post-comments-scroll');
+      scrollBox.scrollTop = scrollBox.scrollHeight;
+    });
+
+    // =========================================================================
+    // 5. INTERACTIVE "SEND DM" CHAT MODAL
+    // =========================================================================
+    let dmInitialized = false;
+
+    function openDmModal(prefilledUserMsg = null) {
+      const modal = document.getElementById('dm-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+
+      if (!dmInitialized) {
+        dmInitialized = true;
+        appendDmMessage('emma', 'Hej du! 👋 Fedt du kigger forbi. Klik på et spørgsmål herunder – eller fang mig direkte på mail, hvis I mangler en kommunikatør med hjerte og strategi.');
+      }
+      if (prefilledUserMsg) {
+        appendDmMessage('user', prefilledUserMsg);
+        setTimeout(() => {
+          appendDmMessage('emma', 'Hvor fedt! Skriv endelig til mig på hej@emmaenemark.dk – jeg glæder mig til at høre fra dig 💚');
+        }, 450);
+      }
+    }
+
+    function closeDmModal() {
+      const modal = document.getElementById('dm-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    function appendDmMessage(sender, text) {
+      const box = document.getElementById('dm-messages');
+      const div = document.createElement('div');
+      div.className = sender === 'user' ? 'flex justify-end' : 'flex justify-start';
+      div.innerHTML = `
+        <div class="${sender === 'user'
+          ? 'bg-forest text-white rounded-2xl rounded-br-sm'
+          : 'bg-white border border-hairline text-ink rounded-2xl rounded-bl-sm'} px-3.5 py-2.5 text-xs sm:text-sm leading-relaxed max-w-[85%] shadow-sm">
+          ${text}
+        </div>
+      `;
+      box.appendChild(div);
+      box.scrollTop = box.scrollHeight;
+    }
+
+    function handleDmQuickReply(type) {
+      const replies = {
+        roles: {
+          q: 'Hvilke roller søger du? 🎯',
+          a: 'Jeg kigger særligt efter roller som kommunikationskonsulent, SoMe-manager, brand/marketing-profil eller digital formidler i Odense, på Fyn eller hybrid.'
+        },
+        strength: {
+          q: 'Hvad er din største styrke? ✨',
+          a: 'Krydsfeltet mellem strategi, kreativt content, redaktørledelse og antropologisk forbrugerforståelse. Jeg kan både lægge planen og få ordene til at ramme plet.'
+        },
+        coffee: {
+          q: 'Skal vi tage en kaffe? ☕',
+          a: 'Meget gerne! Fang mig direkte på hej@emmaenemark.dk – så finder vi et tidspunkt i Odense eller online ☕💚'
+        }
+      };
+      const item = replies[type];
+      if (!item) return;
+      appendDmMessage('user', item.q);
+      setTimeout(() => appendDmMessage('emma', item.a), 380);
+    }
+
+    // =========================================================================
+    // 6. GLOBAL KEYBOARD & BACKDROP HANDLERS
+    // =========================================================================
+    document.addEventListener('keydown', (e) => {
+      if (!document.getElementById('story-modal').classList.contains('hidden')) {
+        if (e.key === 'Escape') closeStory();
+        if (e.key === 'ArrowRight') nextStorySlide();
+        if (e.key === 'ArrowLeft') prevStorySlide();
+        if (e.key === ' ') { e.preventDefault(); toggleStoryPause(); }
+      } else if (!document.getElementById('post-modal').classList.contains('hidden')) {
+        if (e.key === 'Escape') closePostModal();
+        if (e.key === 'ArrowRight') changePostSlide(1);
+        if (e.key === 'ArrowLeft') changePostSlide(-1);
+      } else if (!document.getElementById('dm-modal').classList.contains('hidden')) {
+        if (e.key === 'Escape') closeDmModal();
+      }
+    });
+
+    // Close modals when clicking backdrop
+    document.getElementById('post-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'post-modal') closePostModal();
+    });
+    document.getElementById('dm-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'dm-modal') closeDmModal();
+    });
+
+    // Initial render
+    renderHighlights();
+    renderFeedGrid();
+  </script>
+</body>
+</html>
